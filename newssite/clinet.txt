@@ -1,0 +1,73 @@
+1. Functionality
+
+ Contact Form: Integrate so submissions go to email, Google Sheet, or CRM.
+
+ Mobile Menu: Test on multiple devices and browsers.
+
+ Links: Make sure all internal links (header, footer, buttons) are correct.
+
+ Course Detail Pages: Ensure each course link works and displays correct content.
+
+ Lead Popup: Optional, but if included, set to appear once per user/session.
+
+2. Design & UX
+
+ Remove underlines from logo link.
+
+ Test hover effects and buttons across devices.
+
+ Ensure all sections are responsive on desktop, tablet, and mobile.
+
+ Verify spacing, font sizes, and alignment are consistent.
+
+3. Content
+
+ Verify all text content (typos, grammar, consistency).
+
+ Add course details (syllabus, duration, fees, start dates).
+
+ Add faculty photos and proper titles.
+
+ Add real testimonials with photos if possible.
+
+ Include accurate contact info and map if needed.
+
+4. Performance & Technical
+
+ Optimize images for faster loading.
+
+ Check site on multiple browsers (Chrome, Firefox, Safari, Edge).
+
+ Ensure favicon and site title are set.
+
+ Minify CSS and JS if possible for performance.
+
+ Test SEO basics: meta title, description, alt tags for images.
+
+🟡 Recommended Enhancements
+
+ Hero animation / smooth scroll / subtle fade-in effects.
+
+ Sticky “Enroll Now” button for long pages.
+
+ Testimonial carousel instead of static blocks.
+
+ Add social media links with icons in header/footer.
+
+ Analytics setup (Google Analytics, Google Tag Manager).
+
+ Accessibility improvements (contrast ratio, alt text, keyboard navigation).
+
+🔵 Optional Features (Nice-to-Have)
+
+ Lead magnet popup / newsletter signup.
+
+ Video testimonials or promo video in hero section.
+
+ Chatbot for instant query responses.
+
+ Blog or news section for UPSC updates.
+
+ Multi-language support if targeting regional audiences.
+
+ 
